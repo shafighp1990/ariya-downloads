@@ -1,7 +1,7 @@
 {
-  "versionName": "0.2.7",
-  "versionCode": 6,
-  "url": "https://github.com/shafighp1990/ariya-downloads/releases/download/android-v0.2.7/Ariya-Agent-Android-0.2.7.apk",
-  "sha256": "9976ae80e6269fd5a73e6aea4c6cab862788354687ad6efb55bf12692686c127",
+  "versionName": "0.2.8",
+  "versionCode": 7,
+  "url": "https://github.com/shafighp1990/ariya-downloads/releases/download/android-v0.2.8/Ariya-Agent-Android-0.2.8.apk",
+  "sha256": "7489125782af049a2ed63b5ad28ca844ee6c1a4bad9c2a9893dca0a627ec44dd",
   "signerSha256": "32d49546ff9fbc6da2334b485251d2ab6cffe66b141e18f81c5daa1fbe7ff165"
 }
